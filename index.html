@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Card Studio | Create Magical Birthday Cards</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Create premium, animated digital birthday cards with personalized messages and magical themes.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="theme-winter">
+    <div id="app-container">
+        <!-- Editor Sidebar -->
+        <aside class="editor-sidebar">
+            <header class="editor-header">
+                <h1>Card Studio <span class="badge">PRO</span></h1>
+                <p>Personalize your magical greeting</p>
+            </header>
+
+            <form id="card-form" class="editor-form">
+                <div class="input-group">
+                    <label for="recipient-name">Recipient Name</label>
+                    <input type="text" id="recipient-name" maxlength="30" placeholder="e.g. Sarah J.">
+                </div>
+
+                <div class="input-group">
+                    <label for="birthday-message">Personal Message</label>
+                    <textarea id="birthday-message" rows="3" placeholder="Write something heartwarming..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="surprise-text">The Surprise Reveal</label>
+                    <input type="text" id="surprise-text" placeholder="e.g. A hug in a bottle! 🍾">
+                </div>
+
+                <div class="theme-selector">
+                    <label>Choose a Theme</label>
+                    <div class="theme-options">
+                        <button type="button" class="theme-btn active" data-theme="winter" id="btn-winter">
+                            <span class="theme-icon">❄️</span> Winter
+                        </button>
+                        <button type="button" class="theme-btn" data-theme="spring" id="btn-spring">
+                            <span class="theme-icon">🌸</span> Spring
+                        </button>
+                        <button type="button" class="theme-btn" data-theme="midnight" id="btn-midnight">
+                            <span class="theme-icon">✨</span> Midnight
+                        </button>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button type="button" id="share-btn" class="primary-btn">
+                        <span class="icon">🔗</span> Generate Share Link
+                    </button>
+                    <div id="share-success" class="toast hidden">Link copied to clipboard!</div>
+                </div>
+            </form>
+
+            <footer class="editor-footer">
+                <p>Designed with ❤️ by Antigravity</p>
+            </footer>
+        </aside>
+
+        <!-- Preview Viewport -->
+        <main class="preview-viewport">
+            <div id="particle-container"></div>
+            
+            <div class="preview-card-wrapper">
+                <div class="card" id="preview-card">
+                    <div class="card-glass"></div>
+                    <div class="card-content">
+                        <header>
+                            <h2 class="card-title">Happy Birthday</h2>
+                            <h3 id="display-name" class="card-recipient">Your Name</h3>
+                        </header>
+                        
+                        <div class="card-message-body">
+                            <p id="display-message">Wishing you a day as magical and unique as you are. Enjoy every second of your special day!</p>
+                        </div>
+
+                        <div id="surprise-container" class="surprise-reveal hidden">
+                            <div class="surprise-box">
+                                <p id="display-surprise">✨ Something wonderful is coming your way! ✨</p>
+                            </div>
+                        </div>
+
+                        <button id="reveal-btn" class="reveal-btn">Open Your Surprise</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
